@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "3.0.0-rc27",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.0.0-rc27/NOVA-TV-3.0.0-rc27.apk",
-  "sizeBytes": 13781623,
-  "sha256": "1fa2cdbff540aa9ba860bab6841295fdb308630627f68f63b3350e7e13a69818",
-  "notes": "Neue Cinema-Startseite, Schnellzugriffe und Weiterschauen-Karten. Klare Fokusführung und zentrale Einstellungen. Sport mit gemeinsam scrollender Ansicht, neuem Schalke-Bereich und lesbareren Tabellen."
+  "versionCode": 30,
+  "versionName": "3.0.0-rc28",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.0.0-rc28/NOVA-TV-3.0.0-rc28.apk",
+  "sizeBytes": 13889465,
+  "sha256": "c4db444ea3bfb0d1a54ed37e5e669f53a0d2f5b7366c2485c884dc2d4fae4433",
+  "notes": "Pokalnacht und Revierderby mit eigenen Spielplakaten. Direkter Einstieg ins Weiterschauen, Filmcover als Ersatzmotiv, gegliederte Suche und nächste ungesehene Cloud-Folge."
 }
