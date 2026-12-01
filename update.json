@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "3.0.0-rc25",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.0.0-rc25/NOVA-TV-3.0.0-rc25.apk",
+  "versionCode": 28,
+  "versionName": "3.0.0-rc26",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.0.0-rc26/NOVA-TV-3.0.0-rc26.apk",
   "sizeBytes": 13765239,
-  "sha256": "4de0dae5bb0cb9f19f35140bb1f95efdf3ce2c83feb656d078d2bacc583420c3",
+  "sha256": "47458d25c8c8e453a638db2ed8316addd600658bf512101f244b881d20d09709",
   "notes": "Live-TV-Bilder rechts. My Cloud mit sichtbarerer Playerleiste, SMB-Dateisprüngen und Audioinformationen."
 }
