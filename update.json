@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "3.5.5",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.5/NOVA-TV-3.5.5.apk",
+  "versionCode": 40,
+  "versionName": "3.5.6",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.6/NOVA-TV-3.5.6.apk",
   "sizeBytes": 13922233,
-  "sha256": "18d18e91c0d14a642df24d6bd4be899c99124df6643d3818de51113cb8f438c8",
-  "notes": "Großflächiges Entdecken mit ausblendbarer Navigation, direkter Fernbedienungssteuerung im Vollbild und abgesicherten Ladepfaden."
+  "sha256": "d68102f2e65cf3958d3acde81782412944ecf92b783183ce3ef191433dc546f6",
+  "notes": "Ruhigerer Start, bessere TV-Navigation, überarbeitete Mediathek und eine schlanke Spulanzeige mit Zielzeit."
 }
