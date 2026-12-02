@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "3.0.0-rc31",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.0.0-rc31/NOVA-TV-3.0.0-rc31.apk",
-  "sizeBytes": 13889465,
-  "sha256": "ba1c13f288eabe0be6db3c7bcf8fe0b157560d7d16183c93f039de3ab408c866",
-  "notes": "Sanfteres Scrollen in der Live-TV-Senderliste, gezieltere Fernbedienungsnavigation und eine ruhigere Oberfläche mit größeren Filmbildern."
+  "versionCode": 34,
+  "versionName": "3.5.0",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.0/NOVA-TV-3.5.0.apk",
+  "sizeBytes": 13905849,
+  "sha256": "7acfd206cbac2a88913b54b14acd5b0a5aa7b06be553c485556d696181023480",
+  "notes": "NOVA TV 3.5 mit erweitertem TV-Programm, Schalke-Spieltag, Cloud-Covern und korrigierbaren Filminfos, Serienfortsetzung und Streamdiagnose."
 }
