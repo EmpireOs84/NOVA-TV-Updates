@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "3.5.2",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.2/NOVA-TV-3.5.2.apk",
-  "sizeBytes": 13905849,
-  "sha256": "417c45cd700ebf7e6721005b2a6665ef8dbb47ef3cfe098d5ce73db3bb56112e",
-  "notes": "Live TV mit Senderlogos ohne dunkle App-Kacheln und einem aufgeräumten Sendungsbild."
+  "versionCode": 37,
+  "versionName": "3.5.3",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.3/NOVA-TV-3.5.3.apk",
+  "sizeBytes": 13922233,
+  "sha256": "fa38c5d2b2e33c866ba7e0af981eb2ac0e48d6c8b8b14619b5efea3ffdd0dd16",
+  "notes": "Entdecken lädt den Aufmacher zuerst. Dazu kommen ruhigere Sendernamen, abschaltbare falsche Logos, bessere TV-Bildausschnitte und ein präziserer Sportstatus."
 }
