@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "3.5.1",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.1/NOVA-TV-3.5.1.apk",
-  "sizeBytes": 13905845,
-  "sha256": "d5453ad0783788491414d05d70a70d8409dc19bb90b4c2e12a70d4884b0cab7c",
-  "notes": "OLED-Feinschliff mit ausfahrbarem Seitenmenü, klarerer Typografie, zweizeiligen Programmtiteln und kompaktem Player-Menü."
+  "versionCode": 36,
+  "versionName": "3.5.2",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.2/NOVA-TV-3.5.2.apk",
+  "sizeBytes": 13905849,
+  "sha256": "417c45cd700ebf7e6721005b2a6665ef8dbb47ef3cfe098d5ce73db3bb56112e",
+  "notes": "Live TV mit Senderlogos ohne dunkle App-Kacheln und einem aufgeräumten Sendungsbild."
 }
