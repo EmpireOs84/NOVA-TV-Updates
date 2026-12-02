@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "3.0.0-rc30",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.0.0-rc30/NOVA-TV-3.0.0-rc30.apk",
+  "versionCode": 33,
+  "versionName": "3.0.0-rc31",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.0.0-rc31/NOVA-TV-3.0.0-rc31.apk",
   "sizeBytes": 13889465,
-  "sha256": "dd54a5e23db69ec726afe152f2a3f69baa41fe7da03ac6b487d65b69be2db4ea",
-  "notes": "My Cloud erkennt gepunktete Ordnernamen und Filmjahre besser. Die Detailansicht lädt fehlende Filminfos direkt. Bereinigtes Sportprogramm und verbesserte Derby-Lesbarkeit."
+  "sha256": "ba1c13f288eabe0be6db3c7bcf8fe0b157560d7d16183c93f039de3ab408c866",
+  "notes": "Sanfteres Scrollen in der Live-TV-Senderliste, gezieltere Fernbedienungsnavigation und eine ruhigere Oberfläche mit größeren Filmbildern."
 }
