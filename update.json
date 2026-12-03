@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "3.5.7",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.7/NOVA-TV-3.5.7.apk",
+  "versionCode": 42,
+  "versionName": "3.5.8",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.8/NOVA-TV-3.5.8.apk",
   "sizeBytes": 13924031,
-  "sha256": "d8ccb962a4d96056b068370904e2d90a61ab1d0329167d7401ff1201986f9911",
-  "notes": "Stabilerer Kategorienwechsel, weniger Ladeaufwand in My Cloud und blau-weißes Schalke-Originalwappen."
+  "sha256": "24340f39174772530a177daf8dbd9b5fdbdb8276e5860612ff2f7a7bf5f7bff2",
+  "notes": "Sport lädt weniger Daten parallel, Entdecken zeigt Inhalte früher und Installieren behält den TV-Fokus."
 }
