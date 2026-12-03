@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "3.5.8",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.8/NOVA-TV-3.5.8.apk",
+  "versionCode": 43,
+  "versionName": "3.5.9",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.9/NOVA-TV-3.5.9.apk",
   "sizeBytes": 13924031,
-  "sha256": "24340f39174772530a177daf8dbd9b5fdbdb8276e5860612ff2f7a7bf5f7bff2",
-  "notes": "Sport lädt weniger Daten parallel, Entdecken zeigt Inhalte früher und Installieren behält den TV-Fokus."
+  "sha256": "78eb8ed25af42160583c8659e5d0eea7a66aaedf7dd1472e9ecb78a4f24d6318",
+  "notes": "Live TV versucht einen hängenden Senderstart automatisch erneut."
 }
