@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "4.1.0",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.1.0/NOVA-TV-4.1.0.apk",
+  "versionCode": 48,
+  "versionName": "4.2.0",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.0/NOVA-TV-4.2.0.apk",
   "sizeBytes": 13940415,
-  "sha256": "807848d8c3a8788cd4f13c2628bd92d1af8cefade23ad4f414f3e43bf6bc679f",
-  "notes": "Wiedergabe-Info mit Startzeit und Pufferstopps für Live-TV, Filme und My Cloud. Spultasten zeigen dieselbe Zielzeit wie Links und Rechts."
+  "sha256": "2713e9bf1bbb76ca521535d1029df799d54a880fbe7695aa98ed8d21bd59a215",
+  "notes": "Neuer Kino-Look für Live-TV, Filme, Serien, Sport und My Cloud mit kräftigerem TV-Fokus."
 }
