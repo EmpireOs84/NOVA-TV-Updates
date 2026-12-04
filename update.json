@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "4.2.0",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.0/NOVA-TV-4.2.0.apk",
+  "versionCode": 49,
+  "versionName": "4.2.1",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.1/NOVA-TV-4.2.1.apk",
   "sizeBytes": 13940415,
-  "sha256": "2713e9bf1bbb76ca521535d1029df799d54a880fbe7695aa98ed8d21bd59a215",
-  "notes": "Neuer Kino-Look für Live-TV, Filme, Serien, Sport und My Cloud mit kräftigerem TV-Fokus."
+  "sha256": "64278d55ebcda1070075e15ef2180d3d71390841308d6d334ec1ac77905e1d79",
+  "notes": "Mehr Platz für Filmbilder, kompaktere Navigation und bildfüllende My-Cloud-Poster."
 }
