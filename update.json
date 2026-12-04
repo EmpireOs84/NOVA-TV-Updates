@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "4.2.1",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.1/NOVA-TV-4.2.1.apk",
-  "sizeBytes": 13940415,
-  "sha256": "64278d55ebcda1070075e15ef2180d3d71390841308d6d334ec1ac77905e1d79",
-  "notes": "Mehr Platz für Filmbilder, kompaktere Navigation und bildfüllende My-Cloud-Poster."
+  "versionCode": 50,
+  "versionName": "4.2.2",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.2/NOVA-TV-4.2.2.apk",
+  "sizeBytes": 13940411,
+  "sha256": "c0bb89e27081ce4d01e4381fc5c96a91b7407017cd0f3da153a64b4118292328",
+  "notes": "Blau-weißes Schalke-Wappen in Sport. My Cloud puffert weiter voraus und pausiert Medien-Scans während der Wiedergabe."
 }
