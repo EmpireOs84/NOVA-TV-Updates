@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "3.5.9",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.9/NOVA-TV-3.5.9.apk",
-  "sizeBytes": 13924031,
-  "sha256": "78eb8ed25af42160583c8659e5d0eea7a66aaedf7dd1472e9ecb78a4f24d6318",
-  "notes": "Live TV versucht einen hängenden Senderstart automatisch erneut."
+  "versionCode": 44,
+  "versionName": "3.5.10",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v3.5.10/NOVA-TV-3.5.10.apk",
+  "sizeBytes": 13924027,
+  "sha256": "c215b6751d68ac11186b139bbfdc27b17e9a151ab0334a6135ea5720b2101b52",
+  "notes": "Schnellerer Live-Start bei hängender Direktadresse und stabilerer Fokus beim Kategorienwechsel."
 }
