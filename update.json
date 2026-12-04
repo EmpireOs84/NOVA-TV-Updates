@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "4.0.1",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.0.1/NOVA-TV-4.0.1.apk",
-  "sizeBytes": 13924031,
-  "sha256": "5f53175e4ef7e35e59873ba0a5249df46e48a78c0e7b1345a0a05ac10d96ad85",
-  "notes": "Entdecken verbindet das Hero-Bild weich mit der ersten Posterreihe und zeigt den TV-Fokus in Mint."
+  "versionCode": 47,
+  "versionName": "4.1.0",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.1.0/NOVA-TV-4.1.0.apk",
+  "sizeBytes": 13940415,
+  "sha256": "807848d8c3a8788cd4f13c2628bd92d1af8cefade23ad4f414f3e43bf6bc679f",
+  "notes": "Wiedergabe-Info mit Startzeit und Pufferstopps für Live-TV, Filme und My Cloud. Spultasten zeigen dieselbe Zielzeit wie Links und Rechts."
 }
