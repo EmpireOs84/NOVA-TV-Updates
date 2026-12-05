@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "4.2.3",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.3/NOVA-TV-4.2.3.apk",
+  "versionCode": 52,
+  "versionName": "4.2.4",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.4/NOVA-TV-4.2.4.apk",
   "sizeBytes": 13940415,
-  "sha256": "f942c6a17fa8a2abec2981d012e9012c67be1233924f352568062b2a6e70654f",
-  "notes": "Filme und Serien halten die Titelvorschau sichtbar und passen die Poster an die TV-Höhe an."
+  "sha256": "5af68d746aac7c8da0afd01eead6dc11b3d00f6e78e069a4f9120197733889dd",
+  "notes": "Lesbarere Serienposter, Senderlogos mit Ersatzanzeige, ausgerichtete Live-TV-Zeilen und ruhigere Sportkacheln."
 }
