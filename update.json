@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "4.2.4",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.4/NOVA-TV-4.2.4.apk",
-  "sizeBytes": 13940415,
-  "sha256": "5af68d746aac7c8da0afd01eead6dc11b3d00f6e78e069a4f9120197733889dd",
-  "notes": "Lesbarere Serienposter, Senderlogos mit Ersatzanzeige, ausgerichtete Live-TV-Zeilen und ruhigere Sportkacheln."
+  "versionCode": 53,
+  "versionName": "4.2.5",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.5/NOVA-TV-4.2.5.apk",
+  "sizeBytes": 13956799,
+  "sha256": "d9206e7f6f4afe039d34ffb1d5889ad99f5a46d19257dfdb6cc50db73da74c03",
+  "notes": "Neues gemeinsames Layout für Filme und Serien, Senderlogo-Ersatz für HD-Varianten und ProSieben FUN."
 }
