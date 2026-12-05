@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "4.2.6",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.6/NOVA-TV-4.2.6.apk",
+  "versionCode": 55,
+  "versionName": "4.2.7",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.7/NOVA-TV-4.2.7.apk",
   "sizeBytes": 13956799,
-  "sha256": "497adab2e779279a0878071d5ed85328f79bf51a7950293b28646ede9d3f29ad",
-  "notes": "Größere Titelbühne für Filme und Serien, integrierte Filter und freie Cover."
+  "sha256": "2a769ab58b9cd0584b8e2c30c085aba3565aee3456691b7760bd615c9b08104e",
+  "notes": "Feinschliff für Fernbedienung und Kataloge, weniger Hintergrundarbeit beim Scrollen und einheitlichere Ansichten."
 }
