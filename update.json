@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "4.2.7",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v4.2.7/NOVA-TV-4.2.7.apk",
-  "sizeBytes": 13956799,
-  "sha256": "2a769ab58b9cd0584b8e2c30c085aba3565aee3456691b7760bd615c9b08104e",
-  "notes": "Feinschliff für Fernbedienung und Kataloge, weniger Hintergrundarbeit beim Scrollen und einheitlichere Ansichten."
+  "versionCode": 56,
+  "versionName": "5.0.0",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.0.0/NOVA-TV-5.0.0.apk",
+  "sizeBytes": 13956795,
+  "sha256": "173e949b445a3e9ceae2e35dba11b4e1435cadcc1da88410136359b8ca82fcb2",
+  "notes": "NOVA TV 5 mit Programmguide über dem laufenden Bild und schnellerer Live-TV-Wiedergabe bei blockierten Stream-Adressen."
 }
