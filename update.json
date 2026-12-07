@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "5.1.1",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.1.1/NOVA-TV-5.1.1.apk",
-  "sizeBytes": 14262179,
-  "sha256": "18abc3913bfe3022d8f135224464270a9340b397692df6fbe90d76353b630220",
-  "notes": "Live-TV merkt sich funktionierende Senderpfade über Neustarts und zeigt die Zeit bis zum Bild an."
+  "versionCode": 59,
+  "versionName": "5.1.2",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.1.2/NOVA-TV-5.1.2.apk",
+  "sizeBytes": 14279116,
+  "sha256": "66cb49ff4838c920823bd431a99fbe98984232ef8644aa882423941c6b759349",
+  "notes": "Sport zeigt die nächsten Schalke-Spiele mit Vereinswappen und passenden Stadionfotos. Filme und Serien erhalten ein neues Coverraster mit ruhigerem Scrollen."
 }
