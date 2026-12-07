@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "5.1.2",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.1.2/NOVA-TV-5.1.2.apk",
-  "sizeBytes": 14279116,
-  "sha256": "66cb49ff4838c920823bd431a99fbe98984232ef8644aa882423941c6b759349",
-  "notes": "Sport zeigt die nächsten Schalke-Spiele mit Vereinswappen und passenden Stadionfotos. Filme und Serien erhalten ein neues Coverraster mit ruhigerem Scrollen."
+  "versionCode": 60,
+  "versionName": "5.1.3",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.1.3/NOVA-TV-5.1.3.apk",
+  "sizeBytes": 14797531,
+  "sha256": "32ac46c93c00fd36fbbf7aa157a2d9c99c42d9e9f6b092dffb8a0c83c6cec9ce",
+  "notes": "Stadionfotos für Schalke, HSV und Frankfurt sind direkt enthalten. Filme und Serien erhalten hellere Titelbilder, kompaktere Filter und besser lesbare Cover."
 }
