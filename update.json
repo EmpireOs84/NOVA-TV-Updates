@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "5.1.0",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.1.0/NOVA-TV-5.1.0.apk",
+  "versionCode": 58,
+  "versionName": "5.1.1",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.1.1/NOVA-TV-5.1.1.apk",
   "sizeBytes": 14262179,
-  "sha256": "542749154a3ef10409d4394cd1369643462fed545f8ccea66c43536d01646588",
-  "notes": "Handy-Einrichtung per QR-Code und gezielte Entlastung beim Live-Start mit Decoder-Fallback."
+  "sha256": "18abc3913bfe3022d8f135224464270a9340b397692df6fbe90d76353b630220",
+  "notes": "Live-TV merkt sich funktionierende Senderpfade über Neustarts und zeigt die Zeit bis zum Bild an."
 }
