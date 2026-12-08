@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "5.1.3",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.1.3/NOVA-TV-5.1.3.apk",
-  "sizeBytes": 14797531,
-  "sha256": "32ac46c93c00fd36fbbf7aa157a2d9c99c42d9e9f6b092dffb8a0c83c6cec9ce",
-  "notes": "Stadionfotos für Schalke, HSV und Frankfurt sind direkt enthalten. Filme und Serien erhalten hellere Titelbilder, kompaktere Filter und besser lesbare Cover."
+  "versionCode": 61,
+  "versionName": "5.4.0",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.4.0/NOVA-TV-5.4.0.apk",
+  "sizeBytes": 14813915,
+  "sha256": "4c82530dbfd81b7de0fc65211e13765a93d4bdc02e7f2c451829b4e5dba5a11c",
+  "notes": "Entdecken mit Weiterschauen für Filme, Serien und My Cloud, Abendprogramm und Schalke-Spieltag. Startseitenreihen sind anpassbar."
 }
