@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "5.4.0",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.4.0/NOVA-TV-5.4.0.apk",
-  "sizeBytes": 14813915,
-  "sha256": "4c82530dbfd81b7de0fc65211e13765a93d4bdc02e7f2c451829b4e5dba5a11c",
-  "notes": "Entdecken mit Weiterschauen für Filme, Serien und My Cloud, Abendprogramm und Schalke-Spieltag. Startseitenreihen sind anpassbar."
+  "versionCode": 62,
+  "versionName": "5.4.1",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.4.1/NOVA-TV-5.4.1.apk",
+  "sizeBytes": 14830299,
+  "sha256": "cba4ef056644f7336bd22c009622bb69d5baf344336a821aac24cdb6deb30edf",
+  "notes": "Die Vorschau öffnet den gezeigten Titel. Weiterschauen zeigt My-Cloud-Bilder und Folgendaten. Das Abendprogramm zeigt Sendung, Sender und Startzeit."
 }
