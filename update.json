@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "5.4.1",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.4.1/NOVA-TV-5.4.1.apk",
+  "versionCode": 63,
+  "versionName": "5.5.0",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.5.0/NOVA-TV-5.5.0.apk",
   "sizeBytes": 14830299,
-  "sha256": "cba4ef056644f7336bd22c009622bb69d5baf344336a821aac24cdb6deb30edf",
-  "notes": "Die Vorschau öffnet den gezeigten Titel. Weiterschauen zeigt My-Cloud-Bilder und Folgendaten. Das Abendprogramm zeigt Sendung, Sender und Startzeit."
+  "sha256": "d06875cf0ef753f22c0a75f58163bde2e72183235f2c435f10b470e31a9914bb",
+  "notes": "Klarer Fernbedienungsfokus, Rückkehr zur aktiven Kategorie, schnellere Suchbedienung und Titel samt Restlaufzeit im Player."
 }
