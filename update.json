@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "5.5.0",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.5.0/NOVA-TV-5.5.0.apk",
+  "versionCode": 64,
+  "versionName": "5.5.1",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.5.1/NOVA-TV-5.5.1.apk",
   "sizeBytes": 14830299,
-  "sha256": "d06875cf0ef753f22c0a75f58163bde2e72183235f2c435f10b470e31a9914bb",
-  "notes": "Klarer Fernbedienungsfokus, Rückkehr zur aktiven Kategorie, schnellere Suchbedienung und Titel samt Restlaufzeit im Player."
+  "sha256": "defcc98426520cbfe4c5e1e650d22b09b0a43f6efc18a4c29e164500a3301835",
+  "notes": "Klarere Hauptaktionen, die vertraute Live-TV-Senderliste und eine leichtere Einblendung im Player."
 }
