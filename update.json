@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "5.7.1",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.7.1/NOVA-TV-5.7.1.apk",
+  "versionCode": 69,
+  "versionName": "6.0.0",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.0.0/NOVA-TV-6.0.0.apk",
   "sizeBytes": 14846683,
-  "sha256": "a43cb29e7662bf126e80009836ea98a8d00f7e163467668ee29c5afc454785b3",
-  "notes": "Trailer für Filme, Serien und My Cloud öffnen sich im YouTube-Player mit TV-Fernbedienung."
+  "sha256": "b190840e2dd7ed98d59e4899f769749cabfc657fc7e75a86932c39905f63346d",
+  "notes": "Neue Navigation oben, Kinovorschau mit Merkliste, ruhige Coverreihen und kompaktere Live-TV-Ansicht."
 }
