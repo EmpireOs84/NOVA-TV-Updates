@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "5.7.0",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.7.0/NOVA-TV-5.7.0.apk",
+  "versionCode": 68,
+  "versionName": "5.7.1",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v5.7.1/NOVA-TV-5.7.1.apk",
   "sizeBytes": 14846683,
-  "sha256": "04bcc81991192913d42df776e90e59c10e9e22fb7afc17b560804a7a52562d2d",
-  "notes": "My Cloud: SMB-Lesetest, automatische Wiederverbindung und aktuelle Datenrate unter Wiedergabe-Info."
+  "sha256": "a43cb29e7662bf126e80009836ea98a8d00f7e163467668ee29c5afc454785b3",
+  "notes": "Trailer für Filme, Serien und My Cloud öffnen sich im YouTube-Player mit TV-Fernbedienung."
 }
