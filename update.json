@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "6.1.1",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.1.1/NOVA-TV-6.1.1.apk",
-  "sizeBytes": 14846683,
-  "sha256": "94c778a8cb1fc1751ac61f9abdbb4c83a3e125894ae04f4a140dcf656cb532ad",
-  "notes": "Neuer Startbildschirm, kompakte Film- und Serienfilter, My Cloud mit Titelvorschau und gruppierten Serien sowie Spieltags-Countdown."
+  "versionCode": 72,
+  "versionName": "6.2.0",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.2.0/NOVA-TV-6.2.0.apk",
+  "sizeBytes": 14879451,
+  "sha256": "a94ef81e4f30d6c7afc397eb4f99e9b685a9039e6ef36de577326b34e51cf2cf",
+  "notes": "Neues NOVA-Design mit sanften Übergängen, Weiterschauen und deinen Sendern auf der Startseite. Verbesserte Suche, Handy-Einrichtung und Bedienung bei Wiedergabefehlern."
 }
