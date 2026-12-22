@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "6.2.0",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.2.0/NOVA-TV-6.2.0.apk",
+  "versionCode": 73,
+  "versionName": "6.2.1",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.2.1/NOVA-TV-6.2.1.apk",
   "sizeBytes": 14879451,
-  "sha256": "a94ef81e4f30d6c7afc397eb4f99e9b685a9039e6ef36de577326b34e51cf2cf",
-  "notes": "Neues NOVA-Design mit sanften Übergängen, Weiterschauen und deinen Sendern auf der Startseite. Verbesserte Suche, Handy-Einrichtung und Bedienung bei Wiedergabefehlern."
+  "sha256": "0ac6cc2dacb582d6ea637cfce9006c2ab927aa48ecdc0bf39d15629efe599559",
+  "notes": "Racing Green, warme Akzente und klarer Fokus. Auf der Startseite, bei Filmen und Serien siehst du mehr vom Bild."
 }
