@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "6.2.3",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.2.3/NOVA-TV-6.2.3.apk",
+  "versionCode": 76,
+  "versionName": "6.2.4",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.2.4/NOVA-TV-6.2.4.apk",
   "sizeBytes": 14879451,
-  "sha256": "29696eb04fcc9e4435bc61fd27024556d22a2833774367f21b03281e3b2c1d43",
-  "notes": "Startseite: Mit Pfeil nach unten gelangst du vom Titelbild direkt zu Live TV in den Schnellzugriffen. Pfeil nach oben führt zurück zum Titelbild."
+  "sha256": "538b2b7128f185846e3aae2efd15da822e855c5ac39898fa89ab5711e7f02f50",
+  "notes": "Filme und Serien: mehr Platz für lange Titel und Beschreibungen, freie Sicht auf das Titelbild unter den Kategorien und ein klarer Fokus auf Entdecken."
 }
