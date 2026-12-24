@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "6.2.5",
-  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.2.5/NOVA-TV-6.2.5.apk",
-  "sizeBytes": 14879451,
-  "sha256": "c9675c87c86a3ceaf7f70adc6eebd11bc800d6c46404d0b11a537d67f3dcdca0",
-  "notes": "My Cloud: Mit der Fernbedienung von den Reitern über Suche und Vorschau zu den Covern und wieder zurück navigieren."
+  "versionCode": 78,
+  "versionName": "6.2.6",
+  "apkUrl": "https://github.com/EmpireOs84/NOVA-TV-Updates/releases/download/v6.2.6/NOVA-TV-6.2.6.apk",
+  "sizeBytes": 14895835,
+  "sha256": "fa92f262070887998d4506022f1ef94553b0c0c5bcf2422c99929788fbfad217",
+  "notes": "Entdecken führt von Live TV direkt in deine persönlichen Reihen. My Cloud mit direktem Coverzugriff und kompakter Vorschau. Klarerer Fokus für Ergebnisse und Tabellen."
 }
